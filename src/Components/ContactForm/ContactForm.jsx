@@ -25,7 +25,7 @@ const ContactForm = () => {
             </div>
             
         </div>
-        <Button isoutline={true} text="VIA EMAIL" icon={<ciMail fontSize="25px"/>}/>
+        <Button isoutline={true} text="By Email" icon={<ciMail fontSize="25px"/>}/>
         <form >
           <div className={`${styles.formgroup}`}>
               <label htmlFor="name" >Name</label>
