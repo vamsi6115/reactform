@@ -1,0 +1,15 @@
+.contactsecton h1{
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.contactsecton p{
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    
+}
+.contactsecton{
+    max-width: 800px;
+    margin: 0 auto;
+}
